@@ -8,7 +8,6 @@ accompaniment systems for the tabla.
 
 
 ## Copyright
-Copyright © 2026 Jierong-H.
 
 All rights reserved.
 
